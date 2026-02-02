@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Vendas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sistema de Vendas</h1>
+        </header>
+
+        <main>
+            <section class="card">
+                <h2>Nova Venda</h2>
+                <form id="formVenda">
+                    <div class="form-group">
+                        <label for="dataVenda">Data da Venda</label>
+                        <input type="date" id="dataVenda" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="valor">Valor (R$)</label>
+                        <input type="number" id="valor" step="0.01" min="0" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="vendedorId">ID do Vendedor</label>
+                        <input type="number" id="vendedorId" min="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="vendedorNome">Nome do Vendedor</label>
+                        <input type="text" id="vendedorNome" required>
+                    </div>
+                    <button type="submit" class="btn">Cadastrar Venda</button>
+                </form>
+                <div id="mensagem" class="mensagem"></div>
+            </section>
+
+            <section class="card">
+                <h2>Relatorio de Vendedores</h2>
+                <form id="formRelatorio">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="dataInicio">De</label>
+                            <input type="date" id="dataInicio" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="dataFim">Ate</label>
+                            <input type="date" id="dataFim" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-secondary">Buscar Relatorio</button>
+                </form>
+                <div id="relatorio" class="relatorio"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
